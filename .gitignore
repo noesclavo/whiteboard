@@ -1,0 +1,26 @@
+# Build artifacts
+.build/
+*.app/
+AppIcon.icns
+AppIcon.iconset
+
+# macOS
+.DS_Store
+.tmp/
+
+# Secrets
+.env
+credentials.json
+token.json
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+
+# Swift Package Manager
+Package.resolved
+
+# Agent scaffolding
+directives/
+execution/
